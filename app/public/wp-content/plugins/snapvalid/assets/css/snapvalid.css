@@ -1,0 +1,61 @@
+/* SnapValid Message Container */
+#snapvalid-message {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Checking State */
+.snapvalid-checking {
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Spinner */
+.snapvalid-spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #ddd;
+    border-top: 2px solid #2271b1;
+    border-radius: 50%;
+    animation: snapvalid-spin 0.6s linear infinite;
+}
+
+@keyframes snapvalid-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Valid State */
+.snapvalid-valid {
+    color: #1a7f37;
+}
+
+/* Invalid State */
+.snapvalid-invalid {
+    color: #d63638;
+}
+
+/* Smooth fade animation */
+.snapvalid-fade {
+    opacity: 0;
+    transform: translateY(-3px);
+    animation: snapvalidFadeIn 0.25s ease forwards;
+}
+
+@keyframes snapvalidFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Disabled Place Order Button */
+button#place_order.snapvalid-disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+}

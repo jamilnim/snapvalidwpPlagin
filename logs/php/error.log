@@ -1,0 +1,29 @@
+[27-Feb-2026 23:28:22 UTC] Cron unschedule event error for hook: wc_admin_process_orders_milestone, Error code: could_not_set, Error message: The cron event list could not be saved., Data: {"schedule":"hourly","args":[],"interval":3600}
+[02-Mar-2026 10:06:08 UTC] SnapValid API error
+[02-Mar-2026 13:19:20 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php:7
+Stack trace:
+#0 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/snapvalid-email-verification.php(35): require_once()
+#1 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-settings.php(560): include_once('/Users/s2500148...')
+#2 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-config.php(103): require_once('/Users/s2500148...')
+#3 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-load.php(50): require_once('/Users/s2500148...')
+#4 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-admin/admin-ajax.php(22): require_once('/Users/s2500148...')
+#5 {main}
+  thrown in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php on line 7
+[02-Mar-2026 13:19:22 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php:7
+Stack trace:
+#0 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/snapvalid-email-verification.php(35): require_once()
+#1 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-settings.php(560): include_once('/Users/s2500148...')
+#2 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-config.php(103): require_once('/Users/s2500148...')
+#3 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-load.php(50): require_once('/Users/s2500148...')
+#4 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-admin/admin.php(35): require_once('/Users/s2500148...')
+#5 {main}
+  thrown in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php on line 7
+[02-Mar-2026 13:19:28 UTC] PHP Fatal error:  Uncaught Error: Using $this when not in object context in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php:7
+Stack trace:
+#0 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/snapvalid-email-verification.php(35): require_once()
+#1 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-settings.php(560): include_once('/Users/s2500148...')
+#2 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-config.php(103): require_once('/Users/s2500148...')
+#3 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-load.php(50): require_once('/Users/s2500148...')
+#4 /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-admin/admin.php(35): require_once('/Users/s2500148...')
+#5 {main}
+  thrown in /Users/s2500148/Local Sites/snapvalid-dev/app/public/wp-content/plugins/snapvalid-email-verification/includes/class-validation.php on line 7
